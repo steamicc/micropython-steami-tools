@@ -1,5 +1,13 @@
 # micropython-steami-tools
 
+> **This repository is archived. It never held any code.** It was meant to receive the simulation and validation tools of [micropython-steami-tutorials](https://github.com/steamicc/micropython-steami-tutorials). They continue elsewhere:
+>
+> | For | See |
+> | --- | --- |
+> | Simulating a program without the board | [STeaMi Python editor and simulator](https://python.steami.cc) |
+> | The reference mockups, and how far the screens are from them | [`tests/mockups` of micropython-steami-lib](https://github.com/steamicc/micropython-steami-lib/tree/main/tests/mockups) |
+> | Checking the drivers on a board | [Tests of micropython-steami-lib](https://github.com/steamicc/micropython-steami-lib/blob/main/tests/TESTING.md) |
+
 ## Funding
 
 The development of this project was funded as part of the I-NOVMICRO #2 project.
